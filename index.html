@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nusantara — Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">✦ Nusantara</span>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== SOAL 1: HEADER + NAV (tag semantik 1 & 2) ========== -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#beranda" class="nav-logo">
+        <span class="logo-mark">✦</span> Nusantara
+      </a>
+
+      <nav class="nav-links">
+        <a href="#beranda"    class="nav-link">Beranda</a>
+        <a href="#menu"       class="nav-link">Menu</a>
+        <a href="#dinamis"    class="nav-link">Hari Ini</a>
+        <a href="#registrasi" class="nav-link">Reservasi</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#beranda"    class="m-link" onclick="closeDrawer()">Beranda</a>
+      <a href="#menu"       class="m-link" onclick="closeDrawer()">Menu</a>
+      <a href="#dinamis"    class="m-link" onclick="closeDrawer()">Hari Ini</a>
+      <a href="#registrasi" class="m-link" onclick="closeDrawer()">Reservasi</a>
+    </div>
+  </header>
+
+  <!-- ========== SOAL 1: MAIN (tag semantik 3) ========== -->
+  <main>
+
+    <!-- ========== HERO (tag semantik 4 – section) ========== -->
+    <section id="beranda" class="hero">
+      <div class="hero-orbs">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow anim-up">✦ Fine Dining · Medan · Est. 2020</p>
+        <h1 class="hero-h1 anim-up">
+          <em>Cita Rasa</em><br/>yang Tak<br/>Terlupakan
+        </h1>
+        <p class="hero-p anim-up">Pengalaman kuliner autentik Nusantara dengan sentuhan modern, disajikan dalam suasana hangat dan elegan.</p>
+        <div class="hero-btns anim-up">
+          <a href="#menu" class="btn-pri">Jelajahi Menu</a>
+          <a href="#registrasi" class="btn-ghost">Buat Reservasi ↗</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-dot"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip">
+      <div class="stat"><span class="stat-n">120+</span><span class="stat-l">Menu Pilihan</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">4.9★</span><span class="stat-l">Rating</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">50K+</span><span class="stat-l">Tamu Puas</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">5+</span><span class="stat-l">Tahun</span></div>
+    </div>
+
+    <!-- ========== SOAL 2: KARTU FLEXBOX ========== -->
+    <section id="menu" class="section">
+      <div class="s-header">
+        <p class="s-eye">Menu Unggulan</p>
+        <h2>Pilihan <em>Chef</em> Kami</h2>
+        <p class="s-sub">Setiap hidangan dari bahan segar pilihan dengan bumbu rempah tradisional.</p>
+      </div>
+
+      <!-- FLEXBOX — horizontal desktop, vertikal mobile via Media Query -->
+      <div class="cards-flex">
+        <article class="fcard">
+          <div class="fcard-badge">Best Seller</div>
+          <div class="fcard-emo">🍜</div>
+          <h3>Mie Ayam Spesial</h3>
+          <p>Mie kenyal dengan topping ayam bumbu rempah, bakso pilihan &amp; pangsit renyah.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 25.000</span>
+            <span class="ftag">Main Course</span>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-badge chef">Chef's Pick</div>
+          <div class="fcard-emo">🍛</div>
+          <h3>Nasi Padang Premium</h3>
+          <p>Rendang daging empuk, gulai nangka, dan sambal hijau pedas yang menggugah selera.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 35.000</span>
+            <span class="ftag">Main Course</span>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-emo">🦐</div>
+          <h3>Udang Saus Tiram</h3>
+          <p>Udang segar jumbo ditumis dengan saus tiram premium dan rempah rahasia chef.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 45.000</span>
+            <span class="ftag">Seafood</span>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-emo">🥘</div>
+          <h3>Soto Betawi</h3>
+          <p>Kuah santan gurih dengan daging sapi empuk, kentang, dan tomat segar pilihan.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 30.000</span>
+            <span class="ftag">Soup</span>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-emo">🍢</div>
+          <h3>Sate Madura</h3>
+          <p>Sate ayam pilihan dengan bumbu kacang kental dan lontong hangat nan lezat.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 28.000</span>
+            <span class="ftag">Grilled</span>
+          </div>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-emo">🧋</div>
+          <h3>Es Campur Spesial</h3>
+          <p>Buah-buahan segar, jelly, dan sirup rose yang menyegarkan di hari yang panas.</p>
+          <div class="fcard-foot">
+            <span class="fprice">Rp 18.000</span>
+            <span class="ftag">Minuman</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== SOAL 5: DOM DINAMIS ========== -->
+    <section id="dinamis" class="section section-alt">
+      <div class="s-header">
+        <p class="s-eye">Menu Hari Ini</p>
+        <h2>Kelola <em>Secara Langsung</em></h2>
+        <p class="s-sub">Tambah atau hapus menu tanpa perlu reload halaman.</p>
+      </div>
+
+      <div class="din-wrap">
+        <div class="add-card">
+          <p class="add-title">✦ Tambah Menu Baru</p>
+          <div class="add-row">
+            <div class="fg">
+              <input type="text"   id="in-nama"  placeholder=" " autocomplete="off" />
+              <label>Nama Menu</label>
+            </div>
+            <div class="fg fg-sm">
+              <input type="text"   id="in-emoji" placeholder=" " maxlength="4" autocomplete="off" />
+              <label>Emoji</label>
+            </div>
+            <div class="fg">
+              <input type="number" id="in-harga" placeholder=" " min="1" autocomplete="off" />
+              <label>Harga (Rp)</label>
+            </div>
+          </div>
+          <p class="err-inline" id="err-din"></p>
+          <button class="btn-add" onclick="tambahMenu()">+ Tambah Menu</button>
+        </div>
+
+        <div id="menu-list" class="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== SOAL 3 & 4: FORM REGISTRASI ========== -->
+    <section id="registrasi" class="section">
+      <div class="s-header">
+        <p class="s-eye">Bergabung Bersama Kami</p>
+        <h2>Registrasi <em>&amp; Reservasi</em></h2>
+        <p class="s-sub">Daftar sekarang dan nikmati diskon 20% untuk kunjungan pertama Anda.</p>
+      </div>
+
+      <div class="form-shell">
+
+        <!-- Input 1: text -->
+        <div class="fg">
+          <input type="text"     id="f-nama"  placeholder=" " autocomplete="name" />
+          <label>Nama Lengkap <span class="req">*</span></label>
+          <span class="ferr" id="e-nama"></span>
+        </div>
+
+        <!-- Input 2: email -->
+        <div class="fg">
+          <input type="email"    id="f-email" placeholder=" " autocomplete="email" />
+          <label>Alamat Email <span class="req">*</span></label>
+          <span class="ferr" id="e-email"></span>
+        </div>
+
+        <!-- Input 3: password -->
+        <div class="fg">
+          <input type="password" id="f-pass"  placeholder=" " />
+          <label>Password <span class="req">*</span></label>
+          <span class="ferr" id="e-pass"></span>
+        </div>
+
+        <!-- Input 4: number -->
+        <div class="fg">
+          <input type="number"   id="f-telp"  placeholder=" " min="1" autocomplete="tel" />
+          <label>Nomor Telepon <span class="req">*</span></label>
+          <span class="ferr" id="e-telp"></span>
+        </div>
+
+        <!-- Input 5: select -->
+        <div class="fg fg-sel">
+          <select id="f-kota">
+            <option value="">— Pilih kota —</option>
+            <option>Medan</option>
+            <option>Jakarta</option>
+            <option>Bandung</option>
+            <option>Surabaya</option>
+            <option>Yogyakarta</option>
+          </select>
+          <label class="sel-lbl">Kota Domisili <span class="req">*</span></label>
+          <span class="ferr" id="e-kota"></span>
+        </div>
+
+        <!-- Input 6: radio -->
+        <div class="radio-block">
+          <p class="radio-lbl">Jenis Kelamin <span class="req">*</span></p>
+          <div class="radio-row">
+            <label class="r-opt">
+              <input type="radio" name="gender" value="L" />
+              <span class="r-box">♂ Laki-laki</span>
+            </label>
+            <label class="r-opt">
+              <input type="radio" name="gender" value="P" />
+              <span class="r-box">♀ Perempuan</span>
+            </label>
+          </div>
+          <span class="ferr" id="e-gender"></span>
+        </div>
+
+        <!-- Input 7: checkbox -->
+        <label class="chk-wrap">
+          <input type="checkbox" id="f-setuju" />
+          <span class="chk-box"></span>
+          <span class="chk-txt">Saya menyetujui <u>syarat &amp; ketentuan</u> Restoran Nusantara</span>
+        </label>
+        <span class="ferr" id="e-setuju"></span>
+
+        <button class="btn-submit" onclick="validasiForm()">
+          Daftar Sekarang <span class="arr">→</span>
+        </button>
+
+        <div id="sukses-box" class="sukses-box"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== SOAL 1: FOOTER (tag semantik 5) ========== -->
+  <footer>
+    <div class="footer-in">
+      <div class="footer-logo">✦ Nusantara</div>
+      <p class="footer-tag"><em>Tempat di mana setiap suapan menceritakan sebuah kisah.</em></p>
+      <p class="footer-copy">© 2026 Restoran Nusantara · UTS Praktikum Pemrograman Web Dasar · FIKTI UMSU</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
